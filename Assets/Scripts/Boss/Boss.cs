@@ -2,15 +2,8 @@ using UnityEngine;
 
 public class Boss : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
+    public GameObject HT;
+    void Start(){
+        Instantiate(HT, new Vector3(0, 0, 0), Quaternion.identity);
     }
 }

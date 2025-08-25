@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 3ffe583068856ea4db136371ec931554
+guid: 88a6173e372536043a06bc966e2e227f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6538884015200986928
-    second: Tentacle2_0
+      213: -4605082217839658747
+    second: Tentacle2 1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,12 +113,12 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Tentacle2_0
+      name: Tentacle2 1_0
       rect:
         serializedVersion: 2
-        x: 74
+        x: 0
         y: 0
-        width: 6
+        width: 80
         height: 4
       alignment: 0
       pivot: {x: 0, y: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 0d81776f1a73145a0800000000000000
-      internalID: -6538884015200986928
+      spriteID: 509f2342f167710c0800000000000000
+      internalID: -4605082217839658747
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Tentacle2_0: -6538884015200986928
+      Tentacle2 1_0: -4605082217839658747
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
